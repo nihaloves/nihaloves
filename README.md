@@ -1,126 +1,149 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:14213D,50:0D5C63,100:3BA99C&text=NIHARIKA%20K%20THILAK&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Curious%20enough%20to%20build.%20Ambitious%20enough%20to%20lead.&descAlignY=58&descSize=14" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=nihaloves%20%E2%99%A1&fontSize=62&fontColor=F7DCE8&animation=fadeIn&fontAlignY=38&desc=cs%20student%20%C2%B7%20builds%20things%20%C2%B7%20stares%20at%20stars&descSize=16&descAlignY=60" width="100%" alt=""/>
 
-### Computer Science & Engineering | Developer | Builder
+<img src="https://gifdb.com/images/branded/high/aesthetic-anime-girl-facing-computer-rpb8a4tncak5lrke.gif" width="70%" alt="anime girl typing at her computer"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0D5C63?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nihalovess/)
-[![GitHub](https://img.shields.io/badge/GitHub-nihaloves-14213D?style=flat-square&logo=github&logoColor=white)](https://github.com/nihaloves)
-[![Profile Views](https://komarev.com/ghpvc/?username=nihaloves&style=flat-square&color=3BA99C)](https://github.com/nihaloves)
+<br/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=EAA7C6&center=true&vCenter=true&width=520&height=40&lines=hi%2C+i'm+niharikaaa+%E2%99%A1;computer+science+%26+engineering;ships+things+%F0%9F%8C%B8;astronomy+%C2%B7+code+%C2%B7+stories" alt="typing animation"/>
+</a>
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/linkedin-6E2C4B?style=for-the-badge&logo=linkedin&logoColor=F7DCE8)](https://www.linkedin.com/in/nihalovess/)
+[![GitHub](https://img.shields.io/badge/github-381627?style=for-the-badge&logo=github&logoColor=F7DCE8)](https://github.com/nihaloves)
+![visitors](https://komarev.com/ghpvc/?username=nihaloves&color=C96492&style=for-the-badge&label=visitors)
+
+<br/>
+
+```
+  /\_/\    < less scrolling,
+ ( ˶ᵔ ᵕ ᵔ˶ )     more making >
+  /  づ♡
+```
 
 </div>
 
----
+<br/>
 
-## About
+## ✧ about me
 
-I'm a Computer Science and Engineering student interested in building technology that solves real problems.
+i'm a CSE student who can't leave things alone until i know how they work. most of my time goes into code, astronomy, why people behave the way they do online, books, and whatever rabbit hole showed up at 1am.
 
-My interests span software engineering, full-stack development, intelligent systems, and the intersection of technology and human behaviour.
+i used to save a lot of ideas. now i build them, and this is where they live ♡
 
-I enjoy taking ideas from concept to implementation, experimenting with different technologies, and learning by building.
+<br/>
 
-Currently exploring how thoughtful engineering can turn interesting ideas into useful products.
+## ⋆｡ﾟ☁︎｡⋆ what i'm into
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⌨️ building</h3>
+      apps and small tools that solve an actual annoyance
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛰️ space</h3>
+      old probes, dead missions, and the data they left behind
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 people + tech</h3>
+      psychology, internet culture, how we use what we build
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌙 writing</h3>
+      stories, worldbuilding, imaginary places with too many rules
+    </td>
+  </tr>
+</table>
 
-## What I'm Working On
+<br/>
 
-- Developing full-stack applications and backend systems.
-- Strengthening Data Structures and Algorithms.
-- Exploring database design and system architecture.
-- Building practical projects with Java, Python, and JavaScript.
-- Exploring AI, research, and interdisciplinary technology.
-- Participating in developer communities and collaborative projects.
-
----
-
-## Technical Skills
-
-**Languages**
-
-[![Languages](https://skillicons.dev/icons?i=c,cpp,java,python,js&theme=dark)](https://skillicons.dev)
-
-**Frontend Development**
-
-[![Frontend](https://skillicons.dev/icons?i=html,css,react&theme=dark)](https://skillicons.dev)
-
-**Backend Development**
-
-[![Backend](https://skillicons.dev/icons?i=nodejs,express&theme=dark)](https://skillicons.dev)
-
-**Databases & Backend Platforms**
-
-[![Databases](https://skillicons.dev/icons?i=mongodb,mysql,sqlite,supabase&theme=dark)](https://skillicons.dev)
-
-**Tools & Development Environment**
-
-[![Tools](https://skillicons.dev/icons?i=git,github,vscode,eclipse,linux&theme=dark)](https://skillicons.dev)
-
-**Also exploring:** REST APIs, full-stack architecture, database management, and software design principles.
-
----
-
-## Selected Projects
-
-A few things I've been building and experimenting with.
-
-### Smart Classroom Management System
-**Java · Swing · MySQL**
-
-A desktop-based classroom management application designed to manage student information, attendance, marks, assignments, and classroom sessions through role-based interfaces.
-
-[View Repository →](https://github.com/nihaloves/smart-classroom-ms)
-
-### Cinema Talkies
-**Full-stack Development · Web Application**
-
-A college TechFest ticketing system with online ticket submissions, payment verification, and a separate volunteer interface for ticket validation.
-
-[View Repository →](https://github.com/nihaloves/cinema-talkies)
-
-### SPORE-NET
-**Network Resilience · Simulation · Bio-inspired Computing**
-
-Exploring adaptive network resilience through a simulation inspired by the transport-network behaviour of *Physarum polycephalum*.
-
-[View Repository →](https://github.com/nihaloves/spore-net)
-
----
-
-## Beyond Coding
-
-I enjoy exploring ideas outside conventional software development.
-
-- **Research:** Astronomy, space technology, and interdisciplinary computing.
-- **Human behaviour:** Psychology, digital culture, and human-centred technology.
-- **Community:** Developer communities, IEEE, and collaborative initiatives.
-- **Creative work:** Writing, storytelling, and building ideas into products.
-
-I believe good technology begins with curiosity and becomes meaningful through thoughtful execution.
-
----
-
-## GitHub Statistics
+## ୨୧ toolkit
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=nihaloves&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nihaloves&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-
-<img src="https://github-readme-streak-stats-eight.vercel.app/?user=nihaloves&theme=tokyonight&hide_border=true" width="95%" />
+![C](https://img.shields.io/badge/C-6E2C4B?style=flat-square&logo=c&logoColor=F7DCE8)
+![C++](https://img.shields.io/badge/C++-6E2C4B?style=flat-square&logo=cplusplus&logoColor=F7DCE8)
+![Java](https://img.shields.io/badge/Java-6E2C4B?style=flat-square&logo=openjdk&logoColor=F7DCE8)
+![Python](https://img.shields.io/badge/Python-6E2C4B?style=flat-square&logo=python&logoColor=F7DCE8)
+![JavaScript](https://img.shields.io/badge/JavaScript-6E2C4B?style=flat-square&logo=javascript&logoColor=F7DCE8)
+![React](https://img.shields.io/badge/React-381627?style=flat-square&logo=react&logoColor=EAA7C6)
+![Node.js](https://img.shields.io/badge/Node.js-381627?style=flat-square&logo=nodedotjs&logoColor=EAA7C6)
+![MySQL](https://img.shields.io/badge/MySQL-6E2C4B?style=flat-square&logo=mysql&logoColor=F7DCE8)
+![MongoDB](https://img.shields.io/badge/MongoDB-6E2C4B?style=flat-square&logo=mongodb&logoColor=F7DCE8)
+![Git](https://img.shields.io/badge/Git-6E2C4B?style=flat-square&logo=git&logoColor=F7DCE8)
+![Linux](https://img.shields.io/badge/Linux-6E2C4B?style=flat-square&logo=linux&logoColor=F7DCE8)
 
 </div>
 
----
+<br/>
+
+## ✦ projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏫 Smart Classroom Management System</h3>
+      <sub><code>Java</code> · <code>Swing</code> · <code>MySQL</code></sub>
+      <br/><br/>
+      desktop app that keeps student records, attendance, marks, assignments and class sessions in one place.
+      <br/><br/>
+      <a href="https://github.com/nihaloves/smart-classroom-ms"><b>view repo ↗</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌌 Abandoned but Not Forgotten</h3>
+      <sub><code>React</code> · <code>NASA APIs</code></sub>
+      <br/><br/>
+      old spacecraft are still out there, still sending things back. this brings those forgotten missions into focus.
+      <br/><br/>
+      <a href="https://github.com/nihaloves/abandoned-but-not-forgotten"><b>view repo ↗</b></a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## ♡ stats
 
 <div align="center">
 
-### A little curiosity goes a long way.
+<img src="https://github-readme-stats.vercel.app/api?username=nihaloves&show_icons=true&hide_border=true&bg_color=240E19&title_color=EAA7C6&text_color=F7DCE8&icon_color=C96492&rank_icon=github" height="165" alt="github stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nihaloves&layout=compact&hide_border=true&bg_color=240E19&title_color=EAA7C6&text_color=F7DCE8" height="165" alt="top languages"/>
 
-*Thinking beyond the obvious.*
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14213D,50:0D5C63,100:3BA99C&height=100&section=footer" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=nihaloves&hide_border=true&background=240E19&ring=C96492&fire=EAA7C6&currStreakNum=F7DCE8&sideNums=F7DCE8&currStreakLabel=EAA7C6&sideLabels=EAA7C6&dates=C96492" alt="streak"/>
+
+<br/><br/>
+
+<img src="https://github-trophies.vercel.app/?username=nihaloves&theme=onedark&no-bg=true&no-frame=true&column=6&margin-w=8" alt="trophies"/>
+
+</div>
+
+<br/>
+
+## ✿ currently
+
+- 🌱 learning, even when it takes a few tries
+- 🚀 shipping before it feels "perfect"
+- 🔭 reading about things that aren't on the syllabus
+- 🤝 looking for dev communities to build with
+
+<br/>
+
+<div align="center">
+
+<img src="https://i.pinimg.com/736x/ef/3d/f3/ef3df3eabd3b5c35d45d834b81946e54.jpg" width="60%" alt="anime coding aesthetic"/>
+
+<br/>
+
+*thanks for stopping by ♡*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt=""/>
 
 </div>
