@@ -2,7 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=nihaloves%20%E2%99%A1&fontSize=62&fontColor=F7DCE8&animation=fadeIn&fontAlignY=38&desc=cs%20student%20%C2%B7%20builds%20things%20%C2%B7%20stares%20at%20stars&descSize=16&descAlignY=60" width="100%" alt=""/>
 
-<img src="https://gifdb.com/images/branded/high/aesthetic-anime-girl-facing-computer-rpb8a4tncak5lrke.gif" width="70%" alt="anime girl typing at her computer"/>
 
 <br/>
 
