@@ -131,7 +131,7 @@ i used to save a lot of ideas. now i build them, and this is where they live ♡
 - 🌱 learning, even when it takes a few tries
 - 🚀 shipping before it feels "perfect"
 - 🔭 reading about things that aren't on the syllabus
-- 🤝 looking for dev communities to build with
+- 🤝 looking for dev communities to build withhh
 
 <br/>
 
