@@ -29,7 +29,7 @@
 
 ## ✧ about me
 
-i'm a CSE student who can't leave things alone until i know how they work. most of my time goes into code, astronomy, why people behave the way they do online, books, and whatever rabbit hole showed up at 1am.
+hii i'm a CSE student who can't leave things alone until i know how they work. most of my time goes into code, astronomy, why people behave the way they do online, books, and whatever rabbit hole showed up at 1am.
 
 i used to save a lot of ideas. now i build them, and this is where they live ♡
 
